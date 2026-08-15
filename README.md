@@ -15,11 +15,11 @@ Runs on the robot PC. One operator claims a session; the robot streams senses ou
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
-      <video src="https://github.com/user-attachments/assets/d3c17830-af35-41fd-b804-f6858a516185" controls playsinline width="280"></video>
+      <video src="https://github.com/user-attachments/assets/09e25bbf-195b-4f9f-aed1-4f8301ba1eeb" controls playsinline width="280"></video>
       <br>G1-D
     </td>
     <td align="center" valign="top" width="50%">
-      <video src="https://github.com/user-attachments/assets/8cce8271-fd2d-476d-b642-f9c23b6d11af" controls playsinline width="280"></video>
+      <video src="https://github.com/user-attachments/assets/ab7e6b79-3e08-49ad-92bc-f7c6d4114bc1" controls playsinline width="280"></video>
       <br>G1, moving camera
     </td>
   </tr>
@@ -73,11 +73,11 @@ Login-protected. The running process is **licensed to that machine**.
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
-      <video src="https://github.com/user-attachments/assets/86fd0287-4c12-4c1c-8e5e-3511c20366f4" controls playsinline width="280"></video>
+      <video src="https://github.com/user-attachments/assets/b4b156e3-2a55-4de0-979b-551a06e4c30d" controls playsinline width="280"></video>
       <br>Recording an episode
     </td>
     <td align="center" valign="top" width="50%">
-      <video src="https://github.com/user-attachments/assets/a39f1850-d20e-43da-821a-1967c1003fb7" controls playsinline width="280"></video>
+      <video src="https://github.com/user-attachments/assets/17c5069a-dbd4-4f9f-84e9-2655ee00ac06" controls playsinline width="280"></video>
       <br>Same episode, robot view
     </td>
   </tr>
@@ -88,7 +88,7 @@ Login-protected. The running process is **licensed to that machine**.
 Field demo, data collection, or policy playback: power the robot, open admin, start teleop, claim from the headset. One stack, one session, one operator.
 
 <p align="center">
-  <video src="https://github.com/user-attachments/assets/35b62776-2f88-4346-9a30-fc3ec5c38066" controls playsinline width="640"></video>
+  <video src="https://github.com/user-attachments/assets/81a3eac5-c9c2-4d42-9f9d-babc0f19d90f" controls playsinline width="640"></video>
   <br>Bartender demo
 </p>
 
@@ -97,11 +97,11 @@ Field demo, data collection, or policy playback: power the robot, open admin, st
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
-      <video src="https://github.com/user-attachments/assets/f4369b1f-1dde-455a-90d3-3c30fa2d6230" controls playsinline width="280"></video>
+      <video src="https://github.com/user-attachments/assets/b93cbe05-5bdb-4815-8e75-94c19a0701b6" controls playsinline width="280"></video>
       <br>Two robots
     </td>
     <td align="center" valign="top" width="50%">
-      <video src="https://github.com/user-attachments/assets/0b022fff-e99d-4bfb-b02e-1a423efc98c5" controls playsinline width="280"></video>
+      <video src="https://github.com/user-attachments/assets/c63173ff-7a53-48a9-96d9-51f4a497d8ed" controls playsinline width="280"></video>
       <br>H1
     </td>
   </tr>
