@@ -1,8 +1,8 @@
-# Teleop
+# Teleop — VR teleoperation for Unitree humanoids
 
 ## Introduction
 
-On-robot stack for **VR teleoperation** of humanoids and arms. An operator in a headset drives the machine in real time: arms, hands, cameras, audio, and (where the robot has them) locomotion and lidar.
+On-robot stack for **VR teleoperation** of **Unitree** humanoids and arms (G1, G1-D, H1, R series) and **Agilex Piper**. An operator in a headset drives the machine in real time: arms, hands, cameras, audio, and (where the robot has them) locomotion and lidar.
 
 Built around the operator first: comfortable to wear, simple enough for non-programmers, and the fastest way to start driving a robot. You need a VR headset and a Wi-Fi router.
 
