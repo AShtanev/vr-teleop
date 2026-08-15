@@ -87,10 +87,14 @@ Login-protected. The running process is **licensed to that machine**.
 
 Field demo, data collection, or policy playback: power the robot, open admin, start teleop, claim from the headset. One stack, one session, one operator.
 
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/81a3eac5-c9c2-4d42-9f9d-babc0f19d90f" controls playsinline width="640"></video>
-  <br>Bartender demo
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <video src="https://github.com/user-attachments/assets/8e08f781-ce43-4063-a0bd-4616c5787c33" controls playsinline width="640"></video>
+      <br>Bartender demo
+    </td>
+  </tr>
+</table>
 
 ## More footage
 
